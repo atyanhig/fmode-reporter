@@ -1,0 +1,9 @@
+[package]
+name = "fmode-reporter"
+version = "0.1.0"
+edition = "2021"
+authors = ["F. Wisniewski"]
+description = "Report and normalize file permission bits"
+license = "MIT"
+
+[dependencies]
